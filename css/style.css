@@ -2,10 +2,10 @@
 Portfolio stylesheet — Fikirte Alemayehu
 ========================================== */
 /* Palette
-Primary #1f5fa8 (blue, same as the logo)
-Dark #22313f (text)
-Accent hsl(37, 91%, 55%) (orange)
-Light #f4f6f9 (page background)
+Primary #e7baa3 (blue, same as the logo)
+Dark #5b5750 (text)
+Accent hsl(188, 10%, 47%)(37, 91%, 55%) (orange)
+Light #a77e58 (page background)
 */
 /* ---------- Base ---------- */
 html {
@@ -15,24 +15,46 @@ h1 { font-size: 2.5rem; } /* 40px */
 h2 { font-size: 1.8rem; } /* about 29px */
 h3 { font-size: 1.2rem; } /* about 19px */
 body {
-background-color: #f4f6f9;
-color: #22313f;
+background-color: #e7baa3;
+color: #5b5750;
 font-family: 'Poppins', Arial, sans-serif;
 font-size: 1rem;
 line-height: 1.6; /* 1.6 × the font size: easier to read */
 }
 h1 {
-color: #1f5fa8; /* hex */
+color: #5b5750; /* hex */
 }
 h2 {
-color: rgb(31, 95, 168); /* the same blue in RGB */
+color: rgb(168, 148, 31); /* the same blue in RGB */
 }
 h3 {
-color: hsl(212, 69%, 39%); /* the same blue in HSL */
+color: hsl(340, 81%, 42%); /* the same blue in HSL */
 }
 mark {
-background-color: rgba(245, 166, 35, 0.35); /* see-through orange */
+background-color: rgba(114, 185, 226, 0.35); /* see-through orange */
 }
 h1 {
-color: orange; /* test colour, replaced in Lab 16 */
+color: #5b5750; /* test colour, replaced in Lab 16 */
+}
+h1 {
+text-align: center;
+font-weight: 700;
+text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+font-size: 6vw;
+}
+h2 {
+text-transform: uppercase;
+letter-spacing: 2px;
+font-weight: 600;
+}
+a {
+color: #1fa85d;
+text-decoration: none; /* removes the underline */
+}
+blockquote {
+font-size: 1.2em; /* 1.2 × the size of its parent */
+font-style: italic;
+}
+code, pre {
+font-family: 'Courier New', monospace;
 }
