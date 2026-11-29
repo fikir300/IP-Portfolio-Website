@@ -297,3 +297,13 @@ header .btn {
 background-color: hsl(37, 91%, 55%);
 color: #22313f;
 }
+aside {
+background-image: radial-gradient(circle at top left, #fff3dc, white 70%);
+}
+footer {
+background-color: #22313f;
+color: rgba(255, 255, 255, 0.8);
+}
+dialog::backdrop {
+background-color: rgba(11, 45, 85, 0.6); /* blue-tinted dimming */
+}
