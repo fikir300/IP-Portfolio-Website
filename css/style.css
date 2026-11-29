@@ -4,7 +4,7 @@ Portfolio stylesheet — Fikirte Alemayehu
 /* Palette
 Primary #e7baa3 (blue, same as the logo)
 Dark #5b5750 (text)
-Accent hsl(188, 10%, 47%)(37, 91%, 55%) (orange)
+Accent hsl(188, 10%, 47%)
 Light #a77e58 (page background)
 */
 /* ---------- Reset ---------- */
@@ -177,7 +177,7 @@ a[href$=".html"]:not(nav a)::after {
 }
 /* ---------- Layout ---------- */
 main {
-max-width: 900px;
+max-width: 1200px;
 margin: 0 auto;
 padding: 0 1rem;
 }
@@ -221,6 +221,7 @@ border-left: 6px solid hsl(37, 91%, 55%);
 padding: 1rem 1.5rem;
 margin: 1rem 0;
 border: 1px solid #d5dde8;
+left-border: 4px solid hsl(188, 10%, 47%);
 }
 .card img,
 video {
@@ -248,4 +249,23 @@ input[type="date"],
 select,
 textarea {
 padding: 0.4rem;
+}
+/* ---------- Tables ---------- */
+table {
+border-collapse: collapse; /* one line between cells, like cellspacing="0" */
+margin: 1rem 0;
+background-color: white;
+}
+th,
+td {
+border: 1px solid #c5d0de; /* like border="1" */
+padding: 0.5rem 0.75rem; /* like cellpadding */
+}
+caption {
+font-weight: 600;
+padding: 0.5rem;
+}
+/* ---------- Lists ---------- */
+ul ul {
+list-style-type: square; /* like type="square" */
 }
