@@ -118,3 +118,23 @@ text-decoration: underline dotted;
 text-transform: uppercase;
 letter-spacing: 1px;
 }
+/* ---------- Link icons ---------- */
+a[href^="https"]::after {
+content: " "; /* leaves this site */
+}
+a[href^="mailto"]::before {
+content: " ";
+}
+a[href^="tel"]::before {
+content: " ";
+}
+a[download]::before {
+content: " ";
+}
+h2::before {
+content: "// ";
+color: hsl(37, 91%, 55%); /* accent orange */
+}
+h2 + p::first-line {
+font-weight: 600;
+}
