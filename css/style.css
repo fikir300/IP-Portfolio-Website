@@ -99,3 +99,22 @@ font-size: 1.1rem;
 legend ~ label {
 font-weight: 600;
 }
+/* ---------- Forms ---------- */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+border: 2px solid #1f5fa8;
+font-family: inherit;
+font-size: 1rem;
+}
+abbr[title] {
+cursor: help;
+text-decoration: underline dotted;
+}
+[class*="btn"] {
+text-transform: uppercase;
+letter-spacing: 1px;
+}
