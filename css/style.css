@@ -7,6 +7,11 @@ Dark #5b5750 (text)
 Accent hsl(188, 10%, 47%)(37, 91%, 55%) (orange)
 Light #a77e58 (page background)
 */
+/* ---------- Reset ---------- */
+* {
+box-sizing: border-box; /* width includes padding and border */
+}
+
 /* ---------- Base ---------- */
 html {
 font-size: 16x; /* 1rem = 16px everywhere */
@@ -20,6 +25,8 @@ color: #5b5750;
 font-family: 'Poppins', Arial, sans-serif;
 font-size: 1rem;
 line-height: 1.6; /* 1.6 × the font size: easier to read */
+margin: 0; /* remove the browser's default 8px */
+
 }
 /* ---------- Headings ---------- */
 h1, h2, h3 {
@@ -167,4 +174,19 @@ background-color: #eef2f7;
 /* ---------- HTML Page Link Arrows ---------- */
 a[href$=".html"]:not(nav a)::after {
     content: " →";
+}
+/* ---------- Layout ---------- */
+main {
+max-width: 900px;
+margin: 0 auto;
+padding: 0 1rem;
+}
+header {
+text-align: center;
+padding: 2rem 1rem;
+}
+footer {
+text-align: center;
+padding: 1.5rem 1rem;
+margin-top: 3rem;
 }
