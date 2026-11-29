@@ -84,7 +84,12 @@ background-color: #5a6b7d;
 }
 
 #contact {
-background-color: #e8eef6;
+background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255,
+0.88)),
+url("../images/contact-bg.jpg");
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
 }
 /* descendant: every link inside the menu */
 nav a {
