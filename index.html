@@ -25,7 +25,7 @@ rel="stylesheet">
         <img src="images/profile.jpg" alt="Portrait of Fikirte Alemayehu"
              title="Fikirte Alemayehu" width="200" height="200">
 
-        <p>Software Engineering student and aspiring web developer.</p>
+        <p class="tagline">Software Engineering student and aspiring web developer.</p>
 
         <button type="button"
                 onclick="document.getElementById('hireDialog').showModal()">
@@ -41,7 +41,7 @@ rel="stylesheet">
                     download my <abbr title="Curriculum Vitae">CV</abbr>
                 </a>.
             </p>
-            <button type="button"
+            <button type="button" class="btn"
                     onclick="document.getElementById('hireDialog').close()">
                 Close
             </button>
@@ -179,21 +179,21 @@ rel="stylesheet">
 
         <section id="projects">
             <h2>Projects</h2>
-            <article>
+            <article class="card">
                 <h3>Simple Calculator</h3>
                 <img src="images/project-calculator.jpg"
                      alt="Screenshot of the calculator showing 12 plus 30 equals 42"
                      width="400" height="250">
                 <p>A calculator that adds, subtracts, multiplies and divides.</p>
             </article>
-            <article>
+            <article class="card">
                 <h3>Library Management System</h3>
                 <img src="images/project-library.jpg"
                      alt="Screenshot of the library management system showing book records"
                      width="400" height="250">
                 <p>A system for managing books in a library.</p>
             </article>
-            <article>
+            <article class="card">
                 <h3>My First Program</h3>
                 <p>
                     The first thing I wrote in C++ was:
@@ -407,8 +407,8 @@ rel="stylesheet">
                 </fieldset>
 
                 <br>
-                <button type="submit">Send Message</button>
-                <button type="reset">Clear</button>
+                <button type="submit" class="btn">Send Message</button>
+                <button type="reset" class="btn btn-secondary">Clear</button>
             </form>
         </section>
     </main>
