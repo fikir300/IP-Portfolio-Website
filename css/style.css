@@ -75,9 +75,7 @@ cursor: pointer;
 .btn-secondary {
 background-color: #5a6b7d;
 }
-.card {
-background-color: white;
-}
+
 #contact {
 background-color: #e8eef6;
 }
@@ -137,4 +135,36 @@ color: hsl(37, 91%, 55%); /* accent orange */
 }
 h2 + p::first-line {
 font-weight: 600;
+}
+/* ---------- Link states ---------- */
+a:link { color: #1f5fa8; } /* not visited yet */
+a:visited { color: #6a3fa0; } /* already visited */
+a:hover { color: hsl(37, 91%, 45%); text-decoration: underline; }
+a:active { color: #b03a2e; } /* while the mouse button is down */
+/* ---------- Link states ---------- */
+a:link { color: #1f5fa8; } /* not visited yet */
+a:visited { color: #6a3fa0; } /* already visited */
+a:hover { color: hsl(37, 91%, 45%); text-decoration: underline; }
+a:active { color: #b03a2e; } /* while the mouse button is down */
+/* first step of every ordered list */
+ol li:first-child {
+font-weight: 600;
+}
+/* striped table rows */
+tbody tr:nth-child(even) {
+background-color: #eef2f7;
+}
+/* ---------- Card Hover Effect ---------- */
+.card {
+    background-color: white;
+    transition: background-color 0.3s ease;
+}
+
+.card:hover {
+    background-color: #f5e1d7;
+}
+
+/* ---------- HTML Page Link Arrows ---------- */
+a[href$=".html"]:not(nav a)::after {
+    content: " →";
 }
