@@ -315,3 +315,11 @@ opacity: 0.85;
 .card:hover img {
 opacity: 1;
 } 
+/* ========================================== 
+ Chapter 3 Part II
+ ========================================== */ 
+/* ---------- Lab 21: Float and overflow ---------- */ 
+.screenshot { 
+ float: left; 
+ width: 45%; 
+ margin: 0 1.5rem 1rem 0; /* space on the right and below, where the text is */ } 
