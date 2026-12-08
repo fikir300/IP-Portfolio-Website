@@ -621,3 +621,45 @@ textarea {
 } 
 .table-wrap { 
      overflow-x: auto; /* the table scrolls inside its own box */ } 
+     @media (max-width: 600px) { 
+ /* rules here apply only when the window is 600px wide or less */ } 
+5. Add two breakpoints at the end of the Lab 26 section. Tablets get two project columns; phones  get one column for everything and a stacked header: 
+@media (max-width: 900px) { 
+ .project-grid { 
+ grid-template-columns: repeat(2, 1fr); 
+ } 
+} 
+@media (max-width: 600px) { 
+ header { 
+ flex-direction: column; 
+ } 
+ .hero-text, 
+ .hero-text h1, 
+ .hero-text .tagline { 
+ text-align: center; 
+ } 
+ h1 { 
+ font-size: 2rem; 
+ } 
+ .project-grid, 
+ .skills-grid { 
+ grid-template-columns: 1fr; 
+ } 
+ .screenshot { 
+ float: none; 
+ width: 100%;
+ margin: 0 0 1rem; 
+ } 
+ section, 
+ aside { 
+ padding: 1rem; 
+ } 
+ nav a { 
+ padding: 0.3rem 0.6rem; 
+ font-size: 0.8rem; 
+ } 
+ footer { 
+ flex-direction: column; 
+ } 
+} 
+
