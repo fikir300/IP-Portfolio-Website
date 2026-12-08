@@ -608,3 +608,16 @@ dd {
 .thanks-box {
     border-radius: var(--radius);
 }
+/* ---------- Lab 26: Responsive design ---------- */ 
+img { 
+ max-width: 100%; /* never wider than its container */ 
+ height: auto; 
+} 
+fieldset {
+ min-width: 0; /* fieldsets refuse to shrink by default */ } 
+select, 
+textarea { 
+ max-width: 100%; 
+} 
+.table-wrap { 
+     overflow-x: auto; /* the table scrolls inside its own box */ } 
