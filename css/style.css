@@ -397,3 +397,15 @@ header img {
 .hero-text h1 { 
  margin: 0 0 0.5rem; 
 } 
+body > nav { 
+ display: flex; 
+ flex-flow: row wrap; /* direction + wrap in one line */  justify-content: center; 
+} 
+footer { 
+ display: flex; 
+ flex-wrap: wrap; 
+ justify-content: space-between; /* first item left, last item right */  align-items: center; 
+} 
+footer p { 
+ margin: 0.25rem 0; 
+} 
