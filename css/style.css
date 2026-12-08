@@ -5,8 +5,9 @@ Portfolio stylesheet — Fikirte Alemayehu
 
 /* ---------- Lab 25: CSS Variables ---------- */
 
+/* ---------- Variables ---------- */
+
 :root {
-    /* Colours */
     --primary: #1f5fa8;
     --primary-dark: #0b2d55;
     --accent: hsl(37, 91%, 55%);
@@ -15,13 +16,12 @@ Portfolio stylesheet — Fikirte Alemayehu
     --muted: #5a6b7d;
 
     --bg: #f4f6f9;
-    --surface: #ffffff;
+    --surface: white;
 
     --border: #d5dde8;
     --overlay: rgba(255, 255, 255, 0.88);
     --glow: #fff3dc;
 
-    /* Spacing */
     --space: 1rem;
 }
 
@@ -170,6 +170,9 @@ textarea {
     border: 2px solid var(--primary);
     font-family: inherit;
     font-size: 1rem;
+
+    background-color: var(--surface);
+    color: var(--text);
 }
 
 abbr[title] {
