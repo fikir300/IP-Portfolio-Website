@@ -294,6 +294,8 @@ border-color: rgba(255, 255, 255, 0.6);
 }
 nav a:hover {
 background-color: rgba(255, 255, 255, 0.15);
+position: relative;
+top: -3px;
 }
 header .btn {
 background-color: hsl(37, 91%, 55%);
@@ -373,4 +375,25 @@ a.back-to-top {
  background-color: white; 
  border: 1px solid #d5dde8; 
  text-align: center; 
+} 
+/* ---------- Lab 23: Flexbox ---------- */ 
+header { 
+ display: flex; 
+ flex-direction: row; 
+ flex-wrap: wrap; 
+ justify-content: center; 
+ align-items: center; 
+ gap: 2rem; 
+} 
+#logo, 
+header img { 
+ margin: 0; /* flexbox handles the centring now */ 
+} 
+.hero-text, 
+.hero-text h1, 
+.hero-text .tagline { 
+ text-align: left; 
+} 
+.hero-text h1 { 
+ margin: 0 0 0.5rem; 
 } 
