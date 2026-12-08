@@ -352,3 +352,9 @@ a.back-to-top {
  padding: 0.5rem 1rem; 
  font-weight: 600; 
 } 
+body > nav { 
+ z-index: 100; 
+} 
+a.back-to-top { 
+ z-index: 100; 
+} 
