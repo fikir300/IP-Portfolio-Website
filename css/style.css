@@ -683,3 +683,19 @@ textarea {
         min-height: 44px;
     }
 }
+/* ---------- Lab 27: Transitions and animations ---------- */ 
+.btn, 
+nav a { 
+ transition: background-color 0.3s ease;
+} 
+.card img { 
+ transition: opacity 0.3s ease; 
+} 
+.card { 
+ transition: transform 0.3s ease, box-shadow 0.3s ease; 
+} 
+@media (hover: hover) { 
+ .card:hover { 
+ transform: translateY(-6px); 
+ box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* x y blur colour */  } 
+} 
