@@ -21,7 +21,7 @@ Portfolio stylesheet — Fikirte Alemayehu
     --border: #d5dde8;
     --overlay: rgba(255, 255, 255, 0.88);
     --glow: #fff3dc;
-
+--radius: 0.5rem;
     --space: 1rem;
 }
 
@@ -145,6 +145,8 @@ nav a {
 
 .card > p {
     color: var(--muted);
+        border-radius: var(--radius);
+
 }
 
 /* Adjacent sibling selector */
@@ -594,4 +596,15 @@ dl {
 
 dd {
     margin: 0;
+}
+.btn {
+    border-radius: var(--radius);
+}
+
+.contact-links p {
+    border-radius: var(--radius);
+}
+
+.thanks-box {
+    border-radius: var(--radius);
 }
