@@ -493,7 +493,11 @@ a.back-to-top {
     padding: 0.5rem 1rem;
     font-weight: 600;
     z-index: 100;
+   
+
+    animation: bounce 1s infinite alternate;
 }
+
 
 .thanks-page {
     position: relative;
@@ -699,3 +703,51 @@ nav a {
  transform: translateY(-6px); 
  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* x y blur colour */  } 
 } 
+@keyframes fadeUp { 
+ from { 
+ opacity: 0; 
+ transform: translateY(30px); 
+ } 
+ to { 
+ opacity: 1; 
+ transform: translateY(0); 
+ } 
+} 
+.hero-text { 
+ animation: fadeUp 0.8s ease-out 0.2s both; 
+}
+@keyframes spin { 
+ from { transform: rotate(0deg); } 
+ to { transform: rotate(360deg); } 
+}
+#logo { 
+ animation: spin 1s ease-out; 
+} 
+@keyframes pulse { 
+ 0% { transform: scale(1); } 
+ 50% { transform: scale(1.15); } 
+ 100% { transform: scale(1); } 
+} 
+@media (prefers-reduced-motion: reduce) { 
+ * { 
+ animation: none !important; 
+ transition: none !important; 
+ } 
+} 
+
+.badge { 
+ animation: pulse 1.5s ease-in-out infinite; 
+} 
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
