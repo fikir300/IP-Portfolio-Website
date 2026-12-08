@@ -329,3 +329,9 @@ opacity: 1;
 } 
 .card { 
  overflow: auto; /* the card grows to wrap around its floated image */ } 
+pre { 
+ background-color: #22313f; 
+ color: #e4e9f0; 
+ padding: 1rem; 
+ overflow: auto; 
+} 
