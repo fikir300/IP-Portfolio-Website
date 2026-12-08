@@ -662,4 +662,24 @@ textarea {
  flex-direction: column; 
  } 
 } 
+@media (prefers-color-scheme: dark) { 
+ :root { 
+ --primary: #6ea8ff; /* lighter blue reads better on dark */  --text: #e4e9f0; 
+ --muted: #a9b6c6; 
+ --bg: #0f1722; 
+ --surface: #1b2635; 
+ --border: #2c3a4d;
+ --overlay: rgba(15, 23, 34, 0.9); 
+ --glow: #3a2e17; 
+ } 
+ mark { 
+ color: var(--text); 
+ } 
+} 
 
+@media (pointer: coarse) {
+    .btn,
+    nav a {
+        min-height: 44px;
+    }
+}
